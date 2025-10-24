@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="=IE=edge" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Banco Ecopobrasil</title>
+  </head>
+
+  <body>
+    <img src="logo.gif" class="logo" alt="dólar" />
+    <main>
+      <label
+        ><b> converter de</b>
+        <select id="from-currency">
+          <option>R$ Real Brasileiro</option>
+        </select>
+      </label>
+
+      <label
+        ><b> converter para</b>
+        <select class="currency-select">
+          <option value="dolar">US$ Dólar Americano</option>
+          <option value="euro">€ Euro</option>
+        </select>
+      </label>
+      <label
+        ><b>Valor</b>
+        <input class="input-currency" placeholder="R$ 10.000,00" />
+      </label>
+      <button class="convert-button">converter</button>
+      <section>
+        <div class="bandeira">
+          <div class="losango"></div>
+          <div class="circulo"></div>
+          <div class="faixa"></div>
+        </div>
+        <br />
+        <p>Real</p>
+        <p class="currency-value-to-convert">R$ 0,00</p>
+
+        <img src="Vector.png" alt="seta" />
+        <svg
+          viewBox="0 0 200 200"
+          xmlns="http://www.w3.org/2000/svg"
+          width="40"
+          height="40"
+        >
+          <!-- Círculo de fundo vermelho -->
+          <circle cx="100" cy="100" r="100" fill="#B22234" />
+
+          <!-- Listras brancas (criando o padrão circular) -->
+          <path
+            d="M 100 100 A 100 100 0 0 1 186.6 150 L 100 100 Z"
+            fill="#FFFFFF"
+          />
+          <path
+            d="M 100 100 A 100 100 0 0 1 50 186.6 L 100 100 Z"
+            fill="#FFFFFF"
+          />
+          <path
+            d="M 100 100 A 100 100 0 0 0 13.4 50 L 100 100 Z"
+            fill="#FFFFFF"
+          />
+          <path
+            d="M 100 100 A 100 100 0 0 0 150 13.4 L 100 100 Z"
+            fill="#FFFFFF"
+          />
+
+          <!-- Retângulo azul com estrelas -->
+          <path
+            d="M 100 100 L 100 35 A 100 100 0 0 1 165 100 Z"
+            fill="#3C3B6E"
+          />
+
+          <!-- Estrelas brancas (simplificadas) -->
+          <circle cx="115" cy="55" r="2.5" fill="#FFFFFF" />
+          <circle cx="130" cy="55" r="2.5" fill="#FFFFFF" />
+          <circle cx="145" cy="55" r="2.5" fill="#FFFFFF" />
+          <!-- ... mais estrelas ... -->
+        </svg>
+        <br />
+        <p class="currency-name">Dólar</p>
+        <p class="currency-value-converted">US$ 0,00</p>
+      </section>
+    </main>
+    <script src="./conversor.js"></script>
+  </body>
+</html>

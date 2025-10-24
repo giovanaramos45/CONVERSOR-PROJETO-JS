@@ -1,0 +1,131 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "roboto", sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #fedf00 0%, #009b3a 50%, #8b00ff 100%);
+}
+
+.logo {
+  display: block;
+  width: 300px;
+  height: 300px;
+  margin: 20px auto;
+}
+
+main {
+  width: 375px;
+  background: #c2e902;
+  border-radius: 20px;
+  margin: 0 auto;
+  display: block;
+  padding: 44px 24px 23px;
+}
+
+label {
+  color: blue;
+  font-weight: 400;
+  font-size: 14px;
+}
+
+select {
+  background: #f4f4f4;
+  border: 1px solid #bbbb;
+  border-radius: 4px;
+  height: 48px;
+  width: 100%;
+  margin-bottom: 24px;
+  padding-left: 18px;
+  font-weight: 700;
+  font-size: 16px;
+  color: #5555;
+  cursor: pointer;
+}
+
+input {
+  background: #f4f4f4;
+  border: 1px solid #bbbb;
+  border-radius: 4px;
+  height: 48px;
+  width: 100%;
+  margin-bottom: 24px;
+  padding-left: 18px;
+  font-weight: 700;
+  font-size: 16px;
+  color: #5555;
+  cursor: pointer;
+}
+button {
+  background: #772fd3;
+  border-radius: 10px;
+  width: 100%;
+  height: 40px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+}
+button:hover {
+  opacity: 0.4;
+}
+button:active {
+  opacity: 0.6;
+}
+
+.bandeira {
+  width: 60px;
+  height: 60px;
+  background: #009b3a;
+  position: relative;
+  border-radius: 50%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  margin: 0 auto;
+  overflow: hidden;
+}
+.losango {
+  position: absolute;
+  width: 38px;
+  height: 38px;
+  background: #fedf00;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+.circulo {
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  background: #002776;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+.faixa {
+  position: absolute;
+  width: 26px;
+  height: 3px;
+  background: white;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 3;
+}
+
+section {
+  border: 1px solid #772fd3;
+  border-radius: 20px;
+  margin-top: 36px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+img {
+  margin: 15px 0;
+}
