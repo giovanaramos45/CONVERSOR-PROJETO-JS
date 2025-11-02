@@ -12,8 +12,8 @@ const currencyName = document.querySelector(".currency-name");
 
 // Taxas de câmbio (1 BRL = X em moeda estrangeira)
 const exchangeRates = {
-  dolar: 0.19, // 1 BRL = 0.19 USD
-  euro: 0.18, // 1 BRL = 0.18 EUR
+  dolar: 0.186, // 1 BRL = 0.19 USD
+  euro: 0.159, // 1 BRL = 0.18 EUR
 };
 
 // Função para formatar valor em moeda brasileira
